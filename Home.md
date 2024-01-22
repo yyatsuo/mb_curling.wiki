@@ -32,6 +32,16 @@ mb_curlingはmicro:bitを使ったカーリングロボットを製作するプ�
 | M3 nut | | 3 | 
 
 ## 3d-printed parts
+| Part | Description | Qty |
+| ---- | ---- | ---- |
+| Floor | | 1 |
+| Bumper (R) | | 1 |
+| Bumper (L) | | 1 |
+| Body | | 1 |
+| Lid | | 1 |
+| Front Wheel | | 2 |
+| Rear Wheel | | 1 |
+| Rear Wheel Axel | | 1 |
 
 # Build Instruction
 T.B.D
