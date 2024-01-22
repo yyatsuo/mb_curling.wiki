@@ -12,8 +12,24 @@ mb_curlingはmicro:bitを使ったカーリングロボットを製作するプ�
 # BOM
 
 ## Electrics
+| Part | Description | Qty |
+| ---- | ---- | ---- |
+| L293D DIP 16-Pin | Motor Driver | 1 |
+| NJU7223F33 | TO-220F 3.3V Regulator | 1 |
+| NJM2396F50 | TO-220F 5.0V Regulator | 1 |
+| 22μF Capacitor | Aluminum Electrolytic Capacitor | 1 |
+| 0.1μF Capacitor | Ceramic Capacitor | 1 |
+| 0.3μF Capacitor | Ceramic Capacitor | 1 |
+| 10kΩ Resistor | Either carbon film or metal film | 1 |
 
-## Body
+## Body & Mechanical
+| Part | Description | Qty |
+| ---- | ---- | ---- |
+| Tamiya Double Gear Box | Educational Construction Series No.168 | 1 |
+| Micro Switch | For rear bumper | 2 |
+| Toggle Switch | For power switch | 1 |
+| M3 x 16 | For rear wheel axel | 1 |
+| M3 nut | | 3 | 
 
 ## 3d-printed parts
 
