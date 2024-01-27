@@ -30,6 +30,7 @@ mb_curlingはmicro:bitを使ったカーリングロボットを製作するプ�
 | Toggle Switch | For power switch | 1 |
 | M3 x 16 | For rear wheel axel | 1 |
 | M3 nut | | 3 | 
+| Rubber band size #16 | for front tyre | 2 |
 
 ## 3d-printed parts
 | Part | Description | Qty |
@@ -42,6 +43,7 @@ mb_curlingはmicro:bitを使ったカーリングロボットを製作するプ�
 | Front Wheel | | 2 |
 | Rear Wheel | | 1 |
 | Rear Wheel Axel | | 1 |
+| Microswitch Cover | | 2 |
 
 # Build Instruction
 T.B.D
