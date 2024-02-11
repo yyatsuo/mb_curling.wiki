@@ -42,7 +42,57 @@ mb_curlingはmicro:bitを使ったカーリングロボットを製作するプ�
 | Microswitch Cover | 3d-printed parts | 2 |
 
 # Build Instruction
-T.B.D
+モータ用の配線を準備する。基板側の接続用にはQIコネクタを使用する。
+![IMG_0574](https://github.com/yyatsuo/mb_curling/assets/839778/2c7aac4b-818d-405a-80f5-b43858b49e08)
+
+ダブルギアボックスのモータに配線をはんだづけする。
+![IMG_0575](https://github.com/yyatsuo/mb_curling/assets/839778/544135fc-9c76-498b-ae41-8f9d0910c7df)
+
+フロアを準備する。
+![IMG_0568](https://github.com/yyatsuo/mb_curling/assets/839778/f21f052f-f763-463c-9a01-0c1dc24b1051)
+
+リアホイール、リアホイールアクスル、3x16mmの皿キャップネジをフロアに取りつける。
+![IMG_0569](https://github.com/yyatsuo/mb_curling/assets/839778/6d3d88ab-810d-46a8-a3a4-626d2471a120)
+
+![IMG_0570](https://github.com/yyatsuo/mb_curling/assets/839778/1fcd1193-2c96-48e3-ac8d-4595110d2aaf)
+
+マイクロスイッチのNCとNC、CとCを配線して、基板取りつけ用のQIコネクタと配線する。
+![IMG_0577](https://github.com/yyatsuo/mb_curling/assets/839778/41b5dc95-ec10-4cae-98db-76a1124dc960)
+
+マイクロスイッチにスイッチキャップを被せてフロアに取りつける。
+![IMG_0578](https://github.com/yyatsuo/mb_curling/assets/839778/e6b95570-b6ef-4c05-a964-9f0d88247ed5)
+
+左右バンパーをとりつける。
+![IMG_0579](https://github.com/yyatsuo/mb_curling/assets/839778/605596a2-2901-4997-80d1-00b526625e82)
+
+ボディを被せる。
+![IMG_0580](https://github.com/yyatsuo/mb_curling/assets/839778/82682362-0569-4e47-855b-6f6f6ee6a360)
+
+ボディをM3のなべ小ネジとナットで固定する。
+![IMG_0581](https://github.com/yyatsuo/mb_curling/assets/839778/9d72e073-87a9-46c5-8fc0-263ed3b5cb76)
+
+![IMG_0582](https://github.com/yyatsuo/mb_curling/assets/839778/b3d8585f-8d8a-455c-a7d5-ded2026af82a)
+
+![IMG_0583](https://github.com/yyatsuo/mb_curling/assets/839778/83561044-55bf-4384-9e86-19686486d0c1)
+
+14mmナイロンスペーサとプラネジで基板を蓋にとりつける。
+![IMG_0586](https://github.com/yyatsuo/mb_curling/assets/839778/bfaa0a52-f913-40c0-9ca0-f4c9a59ef2fd)
+![IMG_0584](https://github.com/yyatsuo/mb_curling/assets/839778/0819691c-ab2a-47e7-a01f-4b34699d4a15)
+![IMG_0587](https://github.com/yyatsuo/mb_curling/assets/839778/023dfefe-c0ae-4f6c-b8f7-6da40259ac6c)
+
+トグルスイッチと006P電池スナップを配線して、蓋に取りつけ、基板と接続する。
+![IMG_0588](https://github.com/yyatsuo/mb_curling/assets/839778/adec6fa6-f3e5-4b24-95de-8281b9ac5dd3)
+
+電池ホルダーとの距離がやや▼長めなので予め配線の長さを確認しておくこと。
+![IMG_0585](https://github.com/yyatsuo/mb_curling/assets/839778/54110712-182b-4ced-9a1e-afc17861bf98)
+
+基板のP0,P1,P2,3V,GNDのホールに導電性の12mmスペーサを取り付ける。
+![IMG_0593](https://github.com/yyatsuo/mb_curling/assets/839778/dfb44b63-d475-4906-a7ba-15732ae843d8)
+
+12mmスペーサの上にmicro:bitを取り付ける。
+スチール性のなべ小ネジでも問題ないが隣接端子とのショートが気になる場合はプラネジを使うか、表面にナイロンワッシャーを挟むと良い。micro:bit裏面の隣接端子はダミーなのでショートしても問題ない。
+![IMG_0594](https://github.com/yyatsuo/mb_curling/assets/839778/222dccf7-8a4c-4ed7-82d0-c7a4677a94cc)
+
 
 # Programming Instruction
 T.B.D
