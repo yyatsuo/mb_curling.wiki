@@ -56,7 +56,8 @@ mb_curlingはmicro:bitを使ったカーリングロボットを製作するプ�
 
 ![IMG_0570](https://github.com/yyatsuo/mb_curling/assets/839778/1fcd1193-2c96-48e3-ac8d-4595110d2aaf)
 
-マイクロスイッチのNCとNC、CとCを配線して、基板取りつけ用のQIコネクタと配線する。
+マイクロスイッチのNOとNO、CとCを配線して、基板取りつけ用のQIコネクタと配線する。
+TODO: ここに簡易配線図を追加
 ![IMG_0577](https://github.com/yyatsuo/mb_curling/assets/839778/41b5dc95-ec10-4cae-98db-76a1124dc960)
 
 マイクロスイッチにスイッチキャップを被せてフロアに取りつける。
@@ -91,8 +92,9 @@ mb_curlingはmicro:bitを使ったカーリングロボットを製作するプ�
 ![IMG_0585](https://github.com/yyatsuo/mb_curling/assets/839778/54110712-182b-4ced-9a1e-afc17861bf98)
 
 基板に左右のモータとスイッチ、電源のコネクタを接続する。
+モータの回転方向に注意する。
 
-TODO:ここに写真
+TODO:ここに写真を追加
 
 ボディに蓋を取り付ける
 ![IMG_0593](https://github.com/yyatsuo/mb_curling/assets/839778/dfb44b63-d475-4906-a7ba-15732ae843d8)
