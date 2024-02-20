@@ -42,6 +42,10 @@ mb_curlingはmicro:bitを使ったカーリングロボットを製作するプ�
 | Microswitch Cover | 3d-printed parts | 2 |
 
 # Build Instruction
+TODO
+- [ ] Add English version
+- [ ] Resize photos
+
 モータ用の配線を準備する。基板側の接続用にはQIコネクタを使用すると良い。
 ![IMG_0574](https://github.com/yyatsuo/mb_curling/assets/839778/2c7aac4b-818d-405a-80f5-b43858b49e08)
 
